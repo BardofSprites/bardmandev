@@ -1,5 +1,6 @@
 #+title: My Favorite Music
 #+type: basic
+#+tags[]: "Media"
 
 This image was created with typst. Source code [[/docs/music.typ][here]]
 

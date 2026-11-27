@@ -18,23 +18,28 @@ The items with a star (🌟) on them have short reviews.
 {{< book src="/img/book-covers/Kafka on the Shore - Haruki Murakami.jpg" title="Kafka on the Shore - Haruki Murakami" >}}
 {{< book src="/img/book-covers/Beauty and Sadness - Yasunari Kawabata.jpg" title="Beauty and Sadness - Yasunari Kawabata" >}}
 {{< book src="/img/book-covers/Norwegian Wood - Haruki Murakami.jpg" title="Norwegian Wood - Haruki Murakami" >}}
-{{< /book-gallery >}}
-
-* In Progress
-{{< book-gallery >}}
+{{< book src="/img/book-covers/Откровенные рассказы странника духовному своему отцу.jpg" title="Откровенные рассказы странника духовному своему отцу" >}}
+{{< book src="/img/book-covers/Digital Minimalism - Cal Newport.jpg" title="Digital Minimalism - Cal Newport" >}}
 {{< book src="/img/book-covers/Our Thoughts Determine Our Lives - Elder Thaddeus of Vitovnica.jpg" title="Our Thoughts Determine Our Lives - Elder Thaddeus of Vitovnica" >}}
 {{< book src="/img/book-covers/A System for Writing - Bob Doto.jpg" title="A System for Writing - Bob Doto" >}}
 {{< book src="/img/book-covers/Deep Work - Cal Newport.jpg" title="Deep Work - Cal Newport" >}}
+{{< book src="/img/book-covers/How to Take Smart Notes - Sonke Ahrens.jpg" title="How to Take Smart Notes - Sonke Ahrens">}}
+{{< book src="/img/book-covers/the girl with the dragon tattoo - stieg larsson.jpg" title="The Girl With the Dragon Tattoo - Stieg Larsson" >}}
+{{< book src="/img/book-covers/remains-of-the-day.jpg" title="The Remains of the Day - Kazuo Ishiguro" >}}
+{{< /book-gallery >}}
+* In Progress
+{{< book-gallery >}}
+{{< book src="/img/book-covers/the girl who played with fire - stieg larsson.jpg" title="The Girl Who Played with Fire - Stieg Larsson" >}}
+{{< book src="/img/book-covers/hobbit.jpg" title="The Hobbit - JRR Tolkien" >}}
 {{< /book-gallery >}}
 
 * Planned to Read
 These are listed in likely order to read next.
 
 {{< book-gallery >}}
-{{< book src="/img/book-covers/Откровенные рассказы странника духовному своему отцу.jpg" title="Откровенные рассказы странника духовному своему отцу" >}}
+{{< book src="/img/book-covers/the girl who kicked the hornet's nest - stieg larsson.jpg" title="The Girl Who Kicked the Hornet's Nest - Stieg Larsson" >}}
 {{< book src="/img/book-covers/The Narrow Road to the Deep North and Other Travel Sketches - Matsuo Basho.jpg" title="The Narrow Road to the Deep North and Other Travel Sketches - Matsuo Basho" >}}
 {{< book src="/img/book-covers/Kusamakura - Natsume Soseki.jpg" title="Kusamakura - Natsume Soseki" >}}
-{{< book src="/img/book-covers/Digital Minimalism - Cal Newport.jpg" title="Digital Minimalism - Cal Newport" >}}
 {{< book src="/img/book-covers/The Republic - Plato.jpg" title="The Republic - Plato" >}}
 {{< book src="/img/book-covers/The Politics - Aristotle.jpg" title="The Politics - Aristotle" >}}
 {{< book src="/img/book-covers/Christ the Eternal Tao - Hieromonk Damascene.jpg" title="Christ the Eternal Tao - Hieromonk Damascene" >}}
