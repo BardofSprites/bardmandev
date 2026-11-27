@@ -2,7 +2,7 @@
 #+type: landing
 #+tags[]: Media
 
-This page is for sharing my recommendations about media. There are subpages linked that are collections of things I have enjoyed or plan to enjoy. People with similar tastes often end up liking the same few things, so I'm point people towards something possibly new.
+This page is for sharing my recommendations about media. There are subpages linked that are collections of things I have enjoyed or plan to enjoy. People with similar tastes often end up liking the same few things, so maybe I can people towards something possibly new.
 
 - [[/library/books][Reading List]]
 - [[/library/music][Favorite Music]]
